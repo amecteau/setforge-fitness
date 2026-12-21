@@ -40,8 +40,8 @@
 
 		<div class="mb-10 grid grid-cols-1 gap-6 sm:grid-cols-3">
 			{#each platforms as platform (platform.key)}
-				{@const Icon = platformIcon[platform.key]}
-				<div class="platform-card" class:coming-soon={platform.comingSoon}>
+				{const Icon = $derived(platformIcon[platform.key])}
+				<div class={['platform-card', { 'coming-soon': platform.comingSoon }]}>
 					<div class="mb-4 flex justify-center">
 						<Icon class="h-12 w-12 text-slate-300" />
 					</div>

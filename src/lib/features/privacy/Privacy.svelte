@@ -27,7 +27,7 @@
 
 		<div class="grid grid-cols-1 gap-8 sm:grid-cols-3">
 			{#each privacy.items as item (item.id)}
-				{@const Icon = iconMap[item.icon]}
+				{const Icon = $derived(iconMap[item.icon])}
 				<div class="flex flex-col items-center text-center">
 					{#if Icon}
 						<Icon class="mb-4 h-12 w-12 text-blue-500" />

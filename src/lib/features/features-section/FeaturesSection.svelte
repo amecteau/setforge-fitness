@@ -33,7 +33,7 @@
 
 		<div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
 			{#each features.items as item (item.id)}
-				{@const Icon = iconMap[item.icon]}
+				{const Icon = $derived(iconMap[item.icon])}
 				<div class="feature-card">
 					{#if Icon}
 						<Icon class="mb-4 h-8 w-8 text-green-500" />

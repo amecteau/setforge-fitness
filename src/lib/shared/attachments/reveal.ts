@@ -1,6 +1,6 @@
-import type { Action } from 'svelte/action';
+import type { Attachment } from 'svelte/attachments';
 
-export const reveal: Action = (node) => {
+export const reveal: Attachment<HTMLElement> = (node) => {
 	const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 	if (prefersReduced) {
@@ -24,9 +24,5 @@ export const reveal: Action = (node) => {
 
 	observer.observe(node);
 
-	return {
-		destroy() {
-			observer.disconnect();
-		}
-	};
+	return () => observer.disconnect();
 };

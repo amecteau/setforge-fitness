@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { getSiteConfig } from '$lib/site.config.js';
 	import { currentLocale } from '$lib/shared/locale.svelte.js';
-	import { reveal } from '$lib/shared/actions/reveal.js';
+	import { reveal } from '$lib/shared/attachments/reveal.js';
 	import Hero from '$lib/features/hero/Hero.svelte';
 	import FeaturesSection from '$lib/features/features-section/FeaturesSection.svelte';
 	import Screenshots from '$lib/features/screenshots/Screenshots.svelte';
@@ -18,19 +18,19 @@
 <main id="main">
 	<Hero hero={config.hero} downloads={config.downloads} iconSrc={config.iconSrc} />
 
-	<div use:reveal>
+	<div {@attach reveal}>
 		<FeaturesSection features={config.features} />
 	</div>
 
-	<div use:reveal>
+	<div {@attach reveal}>
 		<Screenshots screenshots={config.screenshots} />
 	</div>
 
-	<div use:reveal>
+	<div {@attach reveal}>
 		<Download download={config.download} downloads={config.downloads} />
 	</div>
 
-	<div use:reveal>
+	<div {@attach reveal}>
 		<Privacy privacy={config.privacy} />
 	</div>
 

@@ -5,8 +5,7 @@
 <div class="lang-toggle" role="group" aria-label="Language selection">
 	<button
 		onclick={() => switchLocale('en')}
-		class="lang-btn"
-		class:active={currentLocale() === 'en'}
+		class={['lang-btn', { active: currentLocale() === 'en' }]}
 		aria-pressed={currentLocale() === 'en'}
 	>
 		EN
@@ -14,8 +13,7 @@
 	<span class="lang-sep" aria-hidden="true">|</span>
 	<button
 		onclick={() => switchLocale('es')}
-		class="lang-btn"
-		class:active={currentLocale() === 'es'}
+		class={['lang-btn', { active: currentLocale() === 'es' }]}
 		aria-pressed={currentLocale() === 'es'}
 	>
 		ES
