@@ -43,7 +43,7 @@ The relationship between these files:
 - `.claude/AGENTS.md` — architecture rules, harness conventions, all slash commands
 - `docs/ui-spec.md` — section-by-section design spec (read before building UI)
 - `docs/project-status.md` — phase tracker; update after completing tasks
-- `docs/content.md` — all marketing copy; single source of truth for text
+- `docs/content.md` — marketing copy reference; the shipped copy lives in `messages/en.json` and `messages/es.json`
 
 ### Slash Commands
 
@@ -60,5 +60,5 @@ The relationship between these files:
 - Hardcode copy or URLs in components (use `site.config.ts`)
 - Use `any` types
 - Use `px` units for layout sizing
-- Import `site.config.ts` anywhere except `+page.svelte`
+- Import values from `site.config.ts` anywhere except `+page.svelte` (`import type { SiteConfig }` is fine)
 - Create or edit files without ensuring `npx prettier --check .` passes (run `npx prettier --write .` to fix)

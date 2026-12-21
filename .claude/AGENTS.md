@@ -15,7 +15,7 @@ A professional, app-store-quality promotional website for SetForge — a desktop
 
 - **docs/ui-spec.md** — What every section should look like: layout, content, interactions, responsive breakpoints, component structure. Read before building any UI section.
 - **docs/project-status.md** — Where we are: current phase, task-by-task progress, and what's next. Read when the user asks for "status" or "next". Update after completing tasks.
-- **docs/content.md** — All marketing copy: headlines, body text, feature descriptions, CTA labels. The single source of truth for copy. Never hardcode copy in components — always derive from `src/lib/site.config.ts`.
+- **docs/content.md** — Marketing copy reference: headlines, body text, feature descriptions, CTA labels. The copy the site renders lives in `messages/en.json` and `messages/es.json` (Paraglide), which `src/lib/site.config.ts` reads through `m.*()`; when they differ, the messages files are what ships. Never hardcode copy in components.
 - **docs/architecture.md** — Mermaid diagrams of component hierarchy and data flow.
 
 ### Slash Commands
@@ -86,32 +86,34 @@ src/lib/features/[section]/      ← section components
   ↓ imports
 src/lib/shared/                  ← reusable components, icons, utils
   ↓ imports
-src/lib/site.config.ts           ← atomic content config (no imports)
+src/lib/site.config.ts           ← content config (imports only `$app/paths` and Paraglide messages)
 ```
 
 Never import upward or sideways in this chain.
 
 ### site.config.ts — Single Source of Truth
 
-All content, links, metadata, and download URLs live in `src/lib/site.config.ts`. Components receive this data as props or import from config — they never hardcode strings.
+All content, links, metadata, and download URLs are assembled in `src/lib/site.config.ts`. Section components receive this data as props from `+page.svelte` — they never hardcode strings.
 
 ```typescript
 // src/lib/site.config.ts
-export const siteConfig = {
-  appName: 'SetForge',
-  tagline: 'Count Every Rep. Own Your Progress.',
-  description: '...',
-  githubRepo: 'https://github.com/amecteau/setforge-app',
-  downloads: {
-    windows: { url: '...', label: 'Download for Windows' },
-    android: { url: '...', label: 'Get it on Android' },
-  },
-  features: [...],
-  // etc.
-} as const;
+import { asset, resolve } from '$app/paths';
+import { m } from '$lib/paraglide/messages.js';
+
+export function getSiteConfig() {
+	return {
+		appName: 'SetForge',
+		tagline: m.tagline(),
+		iconSrc: asset('icon.png'),
+		links: { privacyPolicy: resolve('/privacy-policy') }
+		// downloads, features, screenshots, ...
+	};
+}
+
+export type SiteConfig = ReturnType<typeof getSiteConfig>;
 ```
 
-When download links or copy changes, only `site.config.ts` needs updating.
+When download links change, only `site.config.ts` needs updating; copy changes go in `messages/en.json` and `messages/es.json`.
 
 ### TypeScript Rules
 
@@ -140,7 +142,7 @@ When download links or copy changes, only `site.config.ts` needs updating.
 
 - No business logic in section components — they render what they receive
 - Props-first: components receive data via props, not by importing config directly
-- `+page.svelte` is the only file allowed to import from `site.config.ts`
+- `+page.svelte` is the only file that imports values from `site.config.ts`; section components may only `import type { SiteConfig }`
 - All custom icons are Svelte components in `src/lib/shared/icons/`
 
 ---
@@ -184,7 +186,9 @@ setforge-fitness/
 ├── static/
 │   ├── .nojekyll               ← required for GitHub Pages _app/ dir
 │   ├── favicon.png
-│   ├── app-icon.svg            ← copied from setforge-app
+│   ├── icon.png                ← brand icon
+│   ├── og-image.png            ← social share image
+│   ├── CNAME                   ← custom domain (setforge.fitness)
 │   └── screenshots/            ← actual app screenshots (added manually)
 ├── vite.config.ts
 ├── tsconfig.json
@@ -197,9 +201,9 @@ setforge-fitness/
 ## GitHub Pages Configuration
 
 - `vite.config.ts` configures SvelteKit via `sveltekit({...})` with `adapter-static` (SvelteKit 3 has no `svelte.config.js`)
-- Base path: `/setforge-fitness` when `process.env.GITHUB_ACTIONS === 'true'`
+- Base path: none — the site is served from the root of the custom domain in `static/CNAME` (`setforge.fitness`). Add `paths.base` to `sveltekit({...})` only if the site moves to `amecteau.github.io/setforge-fitness/`.
 - `static/.nojekyll` prevents GitHub from ignoring `_app/` folders
-- Deploy target: `gh-pages` branch via `peaceiris/actions-gh-pages@v3`
+- Deploy: `.github/workflows/deploy.yml` builds on push to `main` and publishes `build/` with `actions/upload-pages-artifact@v3` + `actions/deploy-pages@v4` (no `gh-pages` branch)
 
 ---
 
