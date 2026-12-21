@@ -17,7 +17,7 @@ test.describe('SetForge smoke tests', () => {
 		await page.goto('/');
 		await expect(page.getByText('Built for the Gym Floor')).toBeVisible();
 		await expect(page.getByText('See It in Action')).toBeVisible();
-		await expect(page.getByText('Get SetForge Free')).toBeVisible();
+		await expect(page.getByRole('heading', { name: 'Get SetForge', exact: true })).toBeVisible();
 		await expect(page.getByText('Your Reps Stay Yours')).toBeVisible();
 	});
 

@@ -18,10 +18,10 @@
 ## Meta / SEO
 
 - **Page Title**: SetForge — Privacy-First Gym Rep Counter
-- **Meta Description**: Track your reps and sets during every workout. SetForge stores everything locally — no account, no cloud, no ads. Free for Windows and Android.
+- **Meta Description**: Track your reps and sets during every workout. SetForge stores everything locally — no account, no cloud, no ads. Available for Windows and Android.
 - **OG Title**: SetForge — Count Every Rep. Own Your Progress.
 - **OG Description**: A privacy-first gym rep counter for Windows and Android. Your workout data stays on your device.
-- **OG Image**: `/setforge-fitness/og-image.png` (to be created)
+- **OG Image**: `https://setforge.fitness/og-image.png`
 
 ---
 
@@ -32,7 +32,7 @@
 - **CTA Primary**: Download for Windows
 - **CTA Secondary**: Get it on Android
 - **CTA Tertiary**: View on GitHub
-- **Badge Label**: Free & Open Source
+- **Badge Label**: Coming Soon
 
 ---
 
@@ -68,7 +68,7 @@
 
 ## Download Section
 
-- **Section Headline**: Get SetForge Free
+- **Section Headline**: Get SetForge
 - **Section Sub-headline**: Available now for Windows and Android.
 
 | Platform | CTA Label            | Sub-label                     |
