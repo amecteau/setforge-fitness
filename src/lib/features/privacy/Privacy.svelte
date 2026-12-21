@@ -40,7 +40,7 @@
 	</div>
 </section>
 
-<style>
+<style lang="postcss">
 	@reference "tailwindcss";
 
 	.section {

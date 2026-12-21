@@ -20,7 +20,7 @@
 	</button>
 </div>
 
-<style>
+<style lang="postcss">
 	@reference "tailwindcss";
 
 	.lang-toggle {

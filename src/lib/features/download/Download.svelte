@@ -65,7 +65,7 @@
 	</div>
 </section>
 
-<style>
+<style lang="postcss">
 	/* stylelint-disable-next-line at-rule-no-unknown */
 	@reference "tailwindcss";
 

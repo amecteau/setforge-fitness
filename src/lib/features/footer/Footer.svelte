@@ -45,7 +45,7 @@
 	</div>
 </footer>
 
-<style>
+<style lang="postcss">
 	@reference "tailwindcss";
 
 	.site-footer {

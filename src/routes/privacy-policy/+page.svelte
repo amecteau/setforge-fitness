@@ -235,7 +235,7 @@
 	</footer>
 </div>
 
-<style>
+<style lang="postcss">
 	@reference "tailwindcss";
 
 	.page-wrap {
