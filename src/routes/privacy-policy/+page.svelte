@@ -50,8 +50,8 @@
 						SetForge es un contador de repeticiones de gimnasio con privacidad prioritaria para
 						Windows y Android, desarrollado por Andrew Mecteau. Esta política describe cómo SetForge
 						maneja tus datos. En resumen:
-						<strong>no recopilamos ningún dato personal.</strong> Todo lo que SetForge almacena vive
-						exclusivamente en tu dispositivo.
+						<strong>no recopilamos ningún dato personal.</strong> Todo lo que SetForge almacena vive exclusivamente
+						en tu dispositivo.
 					</p>
 				</section>
 
@@ -73,8 +73,9 @@
 				<section>
 					<h2>3. Cómo Usamos tu Información</h2>
 					<p>
-						Como no recopilamos información, no tenemos datos que usar. Tu historial de entrenamiento
-						existe únicamente para servirte dentro de SetForge en tu propio dispositivo.
+						Como no recopilamos información, no tenemos datos que usar. Tu historial de
+						entrenamiento existe únicamente para servirte dentro de SetForge en tu propio
+						dispositivo.
 					</p>
 				</section>
 
@@ -91,8 +92,8 @@
 					<h2>5. Retención y Eliminación de Datos</h2>
 					<p>
 						Todos los datos se almacenan localmente en tu dispositivo y están bajo tu control total.
-						Puedes eliminar tus datos de entrenamiento en cualquier momento desde la configuración de
-						SetForge. Al desinstalar SetForge, se eliminarán todos los datos asociados de tu
+						Puedes eliminar tus datos de entrenamiento en cualquier momento desde la configuración
+						de SetForge. Al desinstalar SetForge, se eliminarán todos los datos asociados de tu
 						dispositivo.
 					</p>
 				</section>
@@ -118,9 +119,9 @@
 				<section>
 					<h2>8. Cambios en Esta Política</h2>
 					<p>
-						Si actualizamos esta política de privacidad, revisaremos la fecha de vigencia en la parte
-						superior de esta página. Te recomendamos revisar esta política periódicamente. El uso
-						continuado de SetForge después de cualquier cambio constituye tu aceptación de la
+						Si actualizamos esta política de privacidad, revisaremos la fecha de vigencia en la
+						parte superior de esta página. Te recomendamos revisar esta política periódicamente. El
+						uso continuado de SetForge después de cualquier cambio constituye tu aceptación de la
 						política actualizada.
 					</p>
 				</section>
@@ -152,8 +153,8 @@
 					<h2>2. Information We Collect</h2>
 					<p>
 						SetForge does not collect, transmit, or store any personal information on external
-						servers. All workout data (exercises, sets, reps, weights, and history) is stored locally
-						in a SQLite database on your device. This data never leaves your device.
+						servers. All workout data (exercises, sets, reps, weights, and history) is stored
+						locally in a SQLite database on your device. This data never leaves your device.
 					</p>
 					<p>
 						We do not collect: names, email addresses, location data, device identifiers, usage
@@ -182,26 +183,26 @@
 					<h2>5. Data Retention and Deletion</h2>
 					<p>
 						All data is stored locally on your device and is under your full control. You can delete
-						your workout data at any time from within SetForge's settings. Uninstalling SetForge will
-						remove all associated data from your device.
+						your workout data at any time from within SetForge's settings. Uninstalling SetForge
+						will remove all associated data from your device.
 					</p>
 				</section>
 
 				<section>
 					<h2>6. Children's Privacy</h2>
 					<p>
-						SetForge is not directed at children under the age of 13. We do not knowingly collect any
-						information from children. Because SetForge collects no personal data from anyone, it
-						inherently does not collect data from children either.
+						SetForge is not directed at children under the age of 13. We do not knowingly collect
+						any information from children. Because SetForge collects no personal data from anyone,
+						it inherently does not collect data from children either.
 					</p>
 				</section>
 
 				<section>
 					<h2>7. Security</h2>
 					<p>
-						Because all data remains on your device and is never transmitted over a network, there is
-						no server-side attack surface. The security of your data depends on the security of your
-						own device.
+						Because all data remains on your device and is never transmitted over a network, there
+						is no server-side attack surface. The security of your data depends on the security of
+						your own device.
 					</p>
 				</section>
 
