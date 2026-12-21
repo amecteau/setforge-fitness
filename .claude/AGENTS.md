@@ -91,6 +91,8 @@ src/lib/site.config.ts           ← content config (imports only `$app/paths` a
 
 Never import upward or sideways in this chain.
 
+Import from `src/lib` with the `#lib/...` subpath import (`package.json` `"imports"`), not `$lib` — SvelteKit 3 deprecates the `$lib` alias. Use current Svelte syntax: `{@attach ...}` attachments (see `shared/attachments/`) instead of `use:` actions, `class={[...]}` objects instead of `class:`, and `{const x = $derived(...)}` instead of `{@const}`. Component `<style>` blocks that use Tailwind `@reference`/`@apply` take `lang="postcss"`.
+
 ### site.config.ts — Single Source of Truth
 
 All content, links, metadata, and download URLs are assembled in `src/lib/site.config.ts`. Section components receive this data as props from `+page.svelte` — they never hardcode strings.
@@ -98,7 +100,7 @@ All content, links, metadata, and download URLs are assembled in `src/lib/site.c
 ```typescript
 // src/lib/site.config.ts
 import { asset, resolve } from '$app/paths';
-import { m } from '$lib/paraglide/messages.js';
+import { m } from '#lib/paraglide/messages.js';
 
 export function getSiteConfig() {
 	return {
