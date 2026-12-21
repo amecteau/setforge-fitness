@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { base } from '$app/paths';
+	import { resolve } from '$app/paths';
 	import { currentLocale } from '$lib/shared/locale.svelte.js';
 	import LanguageToggle from '$lib/shared/components/LanguageToggle.svelte';
 
@@ -19,7 +19,7 @@
 
 <div class="page-wrap">
 	<header class="page-header">
-		<a href={`${base}/`} class="back-link">
+		<a href={resolve('/')} class="back-link">
 			<svg
 				xmlns="http://www.w3.org/2000/svg"
 				width="16"
@@ -228,7 +228,7 @@
 	<footer class="page-footer">
 		<p>© 2026 SetForge. {isEs ? 'Todos los derechos reservados.' : 'All rights reserved.'}</p>
 		<div class="footer-right">
-			<a href={`${base}/`}>setforge.fitness</a>
+			<a href={resolve('/')}>setforge.fitness</a>
 			<LanguageToggle />
 		</div>
 	</footer>

@@ -186,7 +186,6 @@ setforge-fitness/
 │   ├── favicon.png
 │   ├── app-icon.svg            ← copied from setforge-app
 │   └── screenshots/            ← actual app screenshots (added manually)
-├── svelte.config.js
 ├── vite.config.ts
 ├── tsconfig.json
 ├── eslint.config.js
@@ -197,7 +196,7 @@ setforge-fitness/
 
 ## GitHub Pages Configuration
 
-- `svelte.config.js` uses `adapter-static`
+- `vite.config.ts` configures SvelteKit via `sveltekit({...})` with `adapter-static` (SvelteKit 3 has no `svelte.config.js`)
 - Base path: `/setforge-fitness` when `process.env.GITHUB_ACTIONS === 'true'`
 - `static/.nojekyll` prevents GitHub from ignoring `_app/` folders
 - Deploy target: `gh-pages` branch via `peaceiris/actions-gh-pages@v3`

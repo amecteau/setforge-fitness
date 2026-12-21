@@ -1,4 +1,4 @@
-import { base } from '$app/paths';
+import { asset, resolve } from '$app/paths';
 import { m } from '$lib/paraglide/messages.js';
 
 export function getSiteConfig() {
@@ -8,17 +8,17 @@ export function getSiteConfig() {
 		description: m.description(),
 		longDescription: m.long_description(),
 
-		iconSrc: `${base}/icon.png`,
+		iconSrc: asset('icon.png'),
 
 		meta: {
 			title: m.meta_title(),
 			ogTitle: m.meta_og_title(),
 			ogDescription: m.meta_og_description(),
-			ogImage: `${base}/og-image.png`
+			ogImage: asset('og-image.png')
 		},
 
 		links: {
-			privacyPolicy: `${base}/privacy-policy`,
+			privacyPolicy: resolve('/privacy-policy'),
 			supportEmail: 'mailto:setforgefitness@gmail.com'
 		},
 
@@ -101,25 +101,25 @@ export function getSiteConfig() {
 			items: [
 				{
 					id: 'counter',
-					src: `${base}/screenshots/counter.png`,
+					src: asset('screenshots/counter.png'),
 					alt: m.screenshot_counter_alt(),
 					caption: m.screenshot_counter_caption()
 				},
 				{
 					id: 'history',
-					src: `${base}/screenshots/history.png`,
+					src: asset('screenshots/history.png'),
 					alt: m.screenshot_history_alt(),
 					caption: m.screenshot_history_caption()
 				},
 				{
 					id: 'exercises',
-					src: `${base}/screenshots/exercises.png`,
+					src: asset('screenshots/exercises.png'),
 					alt: m.screenshot_exercises_alt(),
 					caption: m.screenshot_exercises_caption()
 				},
 				{
 					id: 'settings',
-					src: `${base}/screenshots/settings.png`,
+					src: asset('screenshots/settings.png'),
 					alt: m.screenshot_settings_alt(),
 					caption: m.screenshot_settings_caption()
 				}

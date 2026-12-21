@@ -6,7 +6,9 @@ import svelte from 'eslint-plugin-svelte';
 import { defineConfig } from 'eslint/config';
 import globals from 'globals';
 import ts from 'typescript-eslint';
-import svelteConfig from './svelte.config.js';
+
+// SvelteKit 3 has no svelte.config.js; mirror the compiler options from vite.config.ts
+const svelteConfig = { compilerOptions: { runes: true } };
 
 const gitignorePath = path.resolve(import.meta.dirname, '.gitignore');
 
