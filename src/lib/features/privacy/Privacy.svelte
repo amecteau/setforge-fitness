@@ -2,7 +2,7 @@
 	import type { SiteConfig } from '$lib/site.config.js';
 	import LockIcon from '$lib/shared/icons/LockIcon.svelte';
 	import EyeOffIcon from '$lib/shared/icons/EyeOffIcon.svelte';
-	import CodeIcon from '$lib/shared/icons/CodeIcon.svelte';
+	import WifiOffIcon from '$lib/shared/icons/WifiOffIcon.svelte';
 	import type { Component } from 'svelte';
 
 	let { privacy }: { privacy: SiteConfig['privacy'] } = $props();
@@ -10,7 +10,7 @@
 	const iconMap: Record<string, Component<{ class?: string }>> = {
 		lock: LockIcon,
 		'eye-off': EyeOffIcon,
-		code: CodeIcon
+		'wifi-off': WifiOffIcon
 	};
 </script>
 

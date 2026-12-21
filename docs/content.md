@@ -87,11 +87,11 @@
 - **Section Headline**: Your Reps Stay Yours
 - **Section Sub-headline**: No account. No tracking. No cloud. SetForge stores everything locally on your device.
 
-| Pillar | Icon    | Title              | Description                                                                     |
-| ------ | ------- | ------------------ | ------------------------------------------------------------------------------- |
-| 1      | Lock    | Local Storage Only | All workout data is stored in a SQLite database on your device. Nothing leaves. |
-| 2      | Eye-Off | No Analytics       | Zero telemetry, zero tracking pixels, zero third-party scripts.                 |
-| 3      | Code    | Open Source        | The full source code is public. Audit it, fork it, or contribute.               |
+| Pillar | Icon     | Title              | Description                                                                             |
+| ------ | -------- | ------------------ | --------------------------------------------------------------------------------------- |
+| 1      | Lock     | Local Storage Only | All workout data is stored in a SQLite database on your device. Nothing leaves.         |
+| 2      | Eye-Off  | No Analytics       | Zero telemetry, zero tracking pixels, zero third-party scripts.                         |
+| 3      | Wifi-Off | Works Offline      | No internet connection required. SetForge runs fully on-device — no server calls, ever. |
 
 ---
 

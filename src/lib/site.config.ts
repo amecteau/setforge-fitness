@@ -152,7 +152,7 @@ export function getSiteConfig() {
 				},
 				{
 					id: 'works-offline',
-					icon: 'device',
+					icon: 'wifi-off',
 					title: m.privacy_works_offline_title(),
 					description: m.privacy_works_offline_description()
 				}

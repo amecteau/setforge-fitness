@@ -255,7 +255,7 @@ Required icons:
 - `DevicesIcon.svelte` — cross-platform
 - `LockIcon.svelte` — local storage
 - `EyeOffIcon.svelte` — no analytics
-- `CodeIcon.svelte` — open source
+- `WifiOffIcon.svelte` — works offline
 - `WindowsIcon.svelte` — Windows platform
 - `AndroidIcon.svelte` — Android platform
 - `GitHubIcon.svelte` — GitHub link
