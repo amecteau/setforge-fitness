@@ -1,8 +1,8 @@
 <script lang="ts">
-	import type { SiteConfig } from '$lib/site.config.js';
-	import LockIcon from '$lib/shared/icons/LockIcon.svelte';
-	import EyeOffIcon from '$lib/shared/icons/EyeOffIcon.svelte';
-	import WifiOffIcon from '$lib/shared/icons/WifiOffIcon.svelte';
+	import type { SiteConfig } from '#lib/site.config.js';
+	import LockIcon from '#lib/shared/icons/LockIcon.svelte';
+	import EyeOffIcon from '#lib/shared/icons/EyeOffIcon.svelte';
+	import WifiOffIcon from '#lib/shared/icons/WifiOffIcon.svelte';
 	import type { Component } from 'svelte';
 
 	let { privacy }: { privacy: SiteConfig['privacy'] } = $props();

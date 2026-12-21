@@ -1,9 +1,9 @@
 <script lang="ts">
-	import type { SiteConfig } from '$lib/site.config.js';
-	import Button from '$lib/shared/components/Button.svelte';
-	import WindowsIcon from '$lib/shared/icons/WindowsIcon.svelte';
-	import AndroidIcon from '$lib/shared/icons/AndroidIcon.svelte';
-	import AppleIcon from '$lib/shared/icons/AppleIcon.svelte';
+	import type { SiteConfig } from '#lib/site.config.js';
+	import Button from '#lib/shared/components/Button.svelte';
+	import WindowsIcon from '#lib/shared/icons/WindowsIcon.svelte';
+	import AndroidIcon from '#lib/shared/icons/AndroidIcon.svelte';
+	import AppleIcon from '#lib/shared/icons/AppleIcon.svelte';
 	import type { Component } from 'svelte';
 
 	let {

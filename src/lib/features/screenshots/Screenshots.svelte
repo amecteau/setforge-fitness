@@ -1,5 +1,5 @@
 <script lang="ts">
-	import type { SiteConfig } from '$lib/site.config.js';
+	import type { SiteConfig } from '#lib/site.config.js';
 
 	let { screenshots }: { screenshots: SiteConfig['screenshots'] } = $props();
 

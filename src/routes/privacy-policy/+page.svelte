@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { currentLocale } from '$lib/shared/locale.svelte.js';
-	import LanguageToggle from '$lib/shared/components/LanguageToggle.svelte';
+	import { currentLocale } from '#lib/shared/locale.svelte.js';
+	import LanguageToggle from '#lib/shared/components/LanguageToggle.svelte';
 
 	const isEs = $derived(currentLocale() === 'es');
 </script>

@@ -19,8 +19,6 @@ export default defineConfig({
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
 			adapter: adapter(),
-			// SvelteKit 3 removed the built-in $lib alias; keep it so existing imports work
-			alias: { $lib: 'src/lib' },
 			prerender: {
 				handleHttpError: ({ path, message }) => {
 					// Ignore 404s for static assets during prerender

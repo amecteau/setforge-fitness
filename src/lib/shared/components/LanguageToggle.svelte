@@ -1,5 +1,5 @@
 <script lang="ts">
-	import { currentLocale, switchLocale } from '$lib/shared/locale.svelte.js';
+	import { currentLocale, switchLocale } from '#lib/shared/locale.svelte.js';
 </script>
 
 <div class="lang-toggle" role="group" aria-label="Language selection">

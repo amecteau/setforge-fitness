@@ -1,6 +1,6 @@
 <script lang="ts">
-	import Button from '$lib/shared/components/Button.svelte';
-	import type { SiteConfig } from '$lib/site.config.js';
+	import Button from '#lib/shared/components/Button.svelte';
+	import type { SiteConfig } from '#lib/site.config.js';
 
 	let {
 		hero,

@@ -1,11 +1,11 @@
 <script lang="ts">
-	import type { SiteConfig } from '$lib/site.config.js';
-	import ShieldIcon from '$lib/shared/icons/ShieldIcon.svelte';
-	import TapIcon from '$lib/shared/icons/TapIcon.svelte';
-	import HistoryIcon from '$lib/shared/icons/HistoryIcon.svelte';
-	import FontSizeIcon from '$lib/shared/icons/FontSizeIcon.svelte';
-	import DumbbellIcon from '$lib/shared/icons/DumbbellIcon.svelte';
-	import DeviceIcon from '$lib/shared/icons/DeviceIcon.svelte';
+	import type { SiteConfig } from '#lib/site.config.js';
+	import ShieldIcon from '#lib/shared/icons/ShieldIcon.svelte';
+	import TapIcon from '#lib/shared/icons/TapIcon.svelte';
+	import HistoryIcon from '#lib/shared/icons/HistoryIcon.svelte';
+	import FontSizeIcon from '#lib/shared/icons/FontSizeIcon.svelte';
+	import DumbbellIcon from '#lib/shared/icons/DumbbellIcon.svelte';
+	import DeviceIcon from '#lib/shared/icons/DeviceIcon.svelte';
 	import type { Component } from 'svelte';
 
 	let { features }: { features: SiteConfig['features'] } = $props();

@@ -1,6 +1,6 @@
 <script lang="ts">
-	import type { SiteConfig } from '$lib/site.config.js';
-	import LanguageToggle from '$lib/shared/components/LanguageToggle.svelte';
+	import type { SiteConfig } from '#lib/site.config.js';
+	import LanguageToggle from '#lib/shared/components/LanguageToggle.svelte';
 
 	let {
 		footer,
